@@ -36,6 +36,7 @@ Start with the free stack: most modern CAPTCHAs are beaten by a clean browser, a
 | **altcha-lib-py** | ALTCHA proof-of-work | [altcha-org/altcha-lib-py](https://github.com/altcha-org/altcha-lib-py) |
 | **friendly-captcha-sdk** | Friendly Captcha widget/PoW | [FriendlyCaptcha/friendly-captcha-sdk](https://github.com/FriendlyCaptcha/friendly-captcha-sdk) |
 | **procaptcha** | Prosopo Procaptcha integration | [prosopo/procaptcha](https://github.com/prosopo/procaptcha) |
+| **unicaptcha** | Multi-provider Python client with a pluggable adapter SDK | [lorien/unicaptcha](https://github.com/lorien/unicaptcha) |
 
 ### 🔤 OCR & Vision
 
