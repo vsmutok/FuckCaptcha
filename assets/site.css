@@ -910,6 +910,15 @@ svg {
   color: #7fd1a6;
 }
 
+.tag-threat {
+  background: rgba(211, 61, 61, 0.12);
+  color: #c02b2b;
+}
+
+[data-theme="dark"] .tag-threat {
+  color: #ff9d9d;
+}
+
 .level {
   display: inline-flex;
   align-items: center;
