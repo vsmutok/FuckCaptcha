@@ -1,5 +1,6 @@
 <div align="center">
 
+# FuckCaptcha [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vsmutok/FuckCaptcha/main/assets/brand/readme-banner-light.png">
