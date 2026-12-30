@@ -15,6 +15,7 @@ Start with the free stack: most modern CAPTCHAs are beaten by a clean browser, a
 | **DrissionPage** | Turnstile, DataDome, widget automation | [g1879/DrissionPage](https://github.com/g1879/DrissionPage) |
 | **Patchright** | Stealth Playwright (patched fingerprints) | [Kaliiiiiiiiii-Vinyzu/patchright-python](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright-python) |
 | **Camoufox** | Anti-detect Firefox with spoofed fingerprints | [daijro/camoufox](https://github.com/daijro/camoufox) |
+| **Clearcote** | Stealth Chromium with engine-level fingerprint patches (Playwright-compatible) | [clearcotelabs/clearcote-browser](https://github.com/clearcotelabs/clearcote-browser) |
 | **undetected-chromedriver** | Patched Selenium Chrome | [ultrafunkamsterdam/undetected-chromedriver](https://github.com/ultrafunkamsterdam/undetected-chromedriver) |
 | **nodriver** | Successor to undetected-chromedriver (CDP) | [ultrafunkamsterdam/nodriver](https://github.com/ultrafunkamsterdam/nodriver) |
 | **Playwright** | Cross-browser automation (patch it for stealth) | [microsoft/playwright-python](https://github.com/microsoft/playwright-python) |
